@@ -46,7 +46,7 @@ Fireball Committee
 * `James P. Lewis <https://www.researchgate.net/profile/James-Lewis-11>`_, Chinese Academy of Sciences, Taiyuan, China
 * `Jose Ortega <http://webs.ftmc.uam.es/jose.ortega/>`_, Universidad de Madrid, Madrid, Spain
 * `Pavel Jelinek <https://nanosurf.fzu.cz/people.php>`_, Institute of Physics of the Czech Academy of Sciences, Praga, Czech Republic
-* `Jesús I. Mendieta Moreno <https://www.icmm.csic.es/en/mendieta-moreno-jesus>`_, Instituto de Ciencias de Materiales de Madrid (CSIC), Madrid, Spain
+* `Jesús I. Mendieta Moreno <https://www.icmm.csic.es/en/mendieta-moreno-jesus>`_, Universidad de Madrid, Madrid, Spain
 
 
 
